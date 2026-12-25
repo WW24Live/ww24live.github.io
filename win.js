@@ -1,0 +1,8 @@
+(()=>{const f=document.getElementById("f"),say=document.getElementById("say"),b=f.querySelector("button"),when=document.getElementById("when"),api=f.dataset.api;
+const tell=t=>{say.textContent=t;say.hidden=false};
+const words={check:"Please check your first name and email. Names can only use letters, spaces, hyphens and apostrophes.",closed:"Entries are closed right now. Please come back soon.",slow:"That's a lot of tries. Please wait an hour and try again.",busy:"We couldn't send your email just now. Please try again in a few minutes."};
+const shut=t=>{[...f.children].forEach(e=>{if(e!==say)e.hidden=true});tell(t)};
+fetch(api+"/state").then(r=>r.json()).then(s=>{if(s.state!=="open"){when.textContent="Entries aren't open right now.";shut(s.state==="closed"?"Entries are closed. The winner is drawn live at 9:30pm, UK time.":"There's no draw open at the moment. Please come back soon.");return}
+when.textContent="Entries close "+new Date(s.closes).toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",timeZone:"Europe/London"})+" at 9pm. We draw one winner live at 9:30pm, UK time."}).catch(()=>shut("The entry form isn't working right now. Please try again later."));
+f.addEventListener("submit",async e=>{e.preventDefault();b.disabled=true;say.hidden=true;let k;try{const r=await fetch(api+"/enter",{method:"POST",body:new URLSearchParams(new FormData(f))});k=(await r.json()).result}catch{k="busy"}
+if(k==="sent")shut("Nearly there! Check your email and tap the link to finish your entry. If it isn't there in a few minutes, look in your spam folder.");else{tell(words[k]||words.busy);b.disabled=false}})})();

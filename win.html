@@ -19,16 +19,23 @@
 <body>
 <header class="top wrap"><a class="logo" href="./" aria-label="WW24 World Wide Wow, home"><span class="fam">WW24</span><span class="row" aria-hidden="true"><span class="small">WORLD<br>WIDE</span><span class="big"><span class="up">WOW</span><span class="dn">WOW</span></span></span></a></header>
 <main>
-<section class="gold" style="padding-top:24px"><div class="wrap"><div class="ticket split"><div><h1>Your Golden Ticket</h1><p>One free draw. One winner every week it runs.</p><p>Entries will close on Saturdays at 9pm, with the winner drawn live at 9:30pm, UK time.</p></div>
-<div class="tear"><h2 style="font-size:clamp(2rem,3.6vw,3.6rem)">Coming soon</h2><p>The draw isn't open yet. When it is, the entry form will be right here on this ticket.</p><a class="plate" href="https://www.youtube.com/@WW24Live/live">Play on YouTube</a></div></div></div></section>
+<section class="gold" style="padding-top:24px"><div class="wrap"><div class="ticket split"><div><h1>Your Golden Ticket</h1><p>Win a £5 Amazon.co.uk voucher</p><p id="when">Entries close on Saturday at 9pm. We draw one winner live at 9:30pm, UK time.</p></div>
+<style>.enter [hidden]{display:none!important}</style><form class="enter tear" id="f" data-api="https://draw.ww24live.com">
+<label for="n">First name</label><input id="n" name="name" autocomplete="given-name" maxlength="20" required>
+<label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" maxlength="120" required>
+<label class="tick"><input type="checkbox" name="adult" value="yes" required> I'm 18 or over and live in the UK</label>
+<label class="tick"><input type="checkbox" name="rules" value="yes" required> <span>I agree to the <a href="rules.html">draw rules</a></span></label>
+<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+<button class="plate">Enter the draw</button><p id="say" role="status" hidden></p>
+<small>One entry per person each week. We use your email only to run the draw. No newsletters. See our <a href="privacy.html">privacy page</a>.</small></form></div></div></section>
 <section class="play"><div class="wrap facts3">
-<div><h2>Spot it.</h2><p>The show will turn gold at surprise moments. Everyone can answer the golden question in the chat, just for fun.</p></div>
-<div><h2>Enter free.</h2><p>Once the form is on this page, it will be open to UK adults, all week, with one entry each. You don't need to watch, play or subscribe, and doing so doesn't change your chances.</p></div>
-<div><h2>See who wins.</h2><p>We'll pick one entry at random, live on the show. We'll only show a first name and an entry number, then email the winner.</p></div>
+<div><h2>Spot it.</h2><p>The show turns gold at surprise moments. Everyone can answer the golden question in the chat, just for fun.</p></div>
+<div><h2>Enter free.</h2><p>Use the form on this page. It's open to UK adults, all week, with one entry each. You don't need to watch, play or subscribe, and doing so doesn't change your chances.</p></div>
+<div><h2>See who wins.</h2><p>We pick one entry at random, live on the show. We only show a first name and an entry number, then email the winner.</p></div>
 </div></section>
 </main>
 <footer><div class="wrap">
 <a class="logo" href="./" aria-label="WW24 World Wide Wow, home"><span class="fam">WW24</span><span class="row" aria-hidden="true"><span class="small">WORLD<br>WIDE</span><span class="big"><span class="up">WOW</span><span class="dn">WOW</span></span></span></a>
 <nav aria-label="Footer"><a href="https://www.youtube.com/@WW24Live/live">Watch on YouTube</a><a href="win.html">Golden Ticket</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="credits.html">Credits</a></nav>
 </div></footer>
-</body></html>
+<script src="win.js"></script></body></html>
