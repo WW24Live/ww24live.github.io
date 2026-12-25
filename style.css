@@ -121,3 +121,27 @@ footer nav a{padding-block:8px}
  .rounds dl div{grid-template-columns:1fr;padding:.8em 0}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* the Golden Ticket */
+:root{--gold:linear-gradient(118deg,#E39A1C,#FFC440 24%,#FFF1BD 42%,#FFC440 58%,#DE8F12 80%,#FFD773)}
+.gold{position:relative;isolation:isolate;padding-block:clamp(64px,8vw,120px);background:#160f04}
+.gold::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--ground),rgb(4 38 28/.15) 24%,rgb(4 38 28/.25) 76%,var(--ground)),url(img/crowd.webp) 50% 40%/cover;filter:sepia(1) saturate(2) brightness(.62)}
+.ticket{--r:18px;background:var(--gold);color:#04261C;padding:clamp(34px,5vw,76px) clamp(38px,6vw,96px);
+ -webkit-mask:radial-gradient(circle var(--r) at 0 50%,#0000 98%,#000) 0 0/51% 52px,radial-gradient(circle var(--r) at 100% 50%,#0000 98%,#000) 100% 0/51% 52px;mask:radial-gradient(circle var(--r) at 0 50%,#0000 98%,#000) 0 0/51% 52px repeat-y,radial-gradient(circle var(--r) at 100% 50%,#0000 98%,#000) 100% 0/51% 52px repeat-y}
+.ticket h1,.ticket h2{font-size:clamp(2.6rem,7.4vw,7rem);font-stretch:112%;letter-spacing:-.035em;line-height:.9}
+.ticket p{font-weight:750;font-size:clamp(1.1rem,1.6vw,1.45rem);line-height:1.35;max-width:32em;margin-top:1em}
+.ticket .plate{background:#04261C;margin-top:1.1em;font-size:clamp(1.25rem,2vw,1.8rem)}
+.ticket.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.ticket.split h1{font-size:clamp(2.6rem,5.6vw,5.6rem)}
+.ticket a:focus-visible,.ticket button:focus-visible,.ticket input:focus-visible{outline:4px solid #04261C;outline-offset:3px}
+.ticket .tear{border-left:5px dotted #04261C;padding-left:clamp(24px,4vw,60px)}
+.enter label{display:block;font-weight:850;font-size:1.15rem}
+.enter input:not([type=checkbox]){display:block;width:100%;height:54px;margin:.3em 0 1em;padding:0 14px;border:3px solid #04261C;background:#fff;color:#04261C;font:inherit;font-weight:700;border-radius:0}
+.enter .tick{display:flex;gap:12px;align-items:flex-start;font-weight:700;font-size:1.05rem;line-height:1.3;margin-bottom:.8em}
+.enter .tick input{flex:none;width:28px;height:28px;margin:0;accent-color:#04261C}
+.enter .plate{margin-top:.5em}
+.enter small{display:block;margin-top:1em;font-size:1rem;font-weight:650;line-height:1.35}
+.facts3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,64px)}
+.facts3 h2{font-size:clamp(1.8rem,3vw,3rem);color:var(--warm);margin-bottom:.35em}
+.facts3 p{font-size:clamp(1.1rem,1.35vw,1.3rem)}
+@media(max-width:760px){.ticket.split,.facts3{grid-template-columns:1fr}.ticket .tear{border-left:0;border-top:5px dotted #04261C;padding:26px 0 0}.ticket{--r:12px;margin-inline:-8px}}
