@@ -3,60 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>World Wide Wow: the live quiz of surprising, true facts</title>
-<meta name="description" content="The live quiz of surprising, true facts. Watch on YouTube, type your answers in the chat and play along with everyone. Free to play.">
-<meta name="theme-color" content="#053B49">
-<link rel="icon" href="img/icon.png">
-<link rel="apple-touch-icon" href="img/icon.png">
+<title>Winner Winner Chicken Dinner: the live TRUE or FALSE game</title>
+<meta name="description" content="A live TRUE or FALSE game on YouTube. Type your answer in the chat. Get it right and your chicken eats. Get it wrong and you're dinner! Free to play.">
+<meta name="theme-color" content="#19a6ff">
+<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png">
 <link rel="canonical" href="https://ww24live.com/">
-<meta property="og:title" content="World Wide Wow: the live quiz of surprising, true facts">
-<meta property="og:description" content="The live quiz of surprising, true facts. Watch on YouTube, type your answers in the chat and play along with everyone. Free to play.">
+<meta property="og:title" content="Winner Winner Chicken Dinner: the live TRUE or FALSE game">
+<meta property="og:description" content="Get it right and your chicken eats. Get it wrong and you're dinner! Free to play in the YouTube chat.">
 <meta property="og:image" content="https://ww24live.com/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="fonts/archivo-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
-<script>{const h=+new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/London",hour:"2-digit",hourCycle:"h23"}).format();document.documentElement.dataset.part=h<2||h>17?"evening":h<10?"morning":"afternoon"}</script>
+<link rel="preload" href="fonts/lilita.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="game.css">
 </head>
 <body>
-<a class="skip" href="#go">Skip to the quiz</a>
-<header class="open"><div class="ph"></div><div class="wrap">
-<h1 class="logo" aria-label="WW24 World Wide Wow"><span class="fam">WW24</span><span class="row" aria-hidden="true"><span class="small">WORLD<br>WIDE</span><span class="big"><span class="up">WOW</span><span class="dn">WOW</span></span></span></h1>
-<h2>The quiz that makes you go wow</h2>
-<p>Surprising facts, all of them true, live on YouTube. Type your answers in the chat and play along. It's free!</p>
-<a class="plate" href="https://www.youtube.com/@WW24Live/live">Play on YouTube</a>
+<a class="skip" href="#go">Skip to the game</a>
+<header class="open rays"><div class="yard"></div><div class="wrap">
+<div><h1 class="logo" aria-label="Winner Winner Chicken Dinner"><b aria-hidden="true">WINNER WINNER</b><i aria-hidden="true">CHICKEN DINNER</i></h1>
+<h2><span>Get it right and you eat.</span> <span>Get it wrong and you're dinner!</span></h2>
+<p>It's a live TRUE or FALSE game on YouTube. Type your answer in the chat and your own chicken joins in. It's free!</p>
+<a class="btn" href="https://www.youtube.com/@WW24Live/live">Play on YouTube</a></div>
+<div class="cast"><img class="king" src="img/king.webp" alt="A golden chick wearing a crown"><img class="a" src="img/chickb.webp" alt=""><img class="c" src="img/roast.webp" alt="A roast chicken on a plate"></div>
 </div></header>
 <main>
-<section class="stage" id="go" aria-label="Have a go">
-<div class="half keep"></div><div class="half go"></div>
-<svg class="crack" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g class="across"><polyline points="63,0 57,11 62,22 55,36 59,49 52,62 56,74 49,88 52,100" stroke="#fff" stroke-width="26"/><polyline points="63,0 57,11 62,22 55,36 59,49 52,62 56,74 49,88 52,100" stroke="var(--pop)" stroke-width="13"/></g><g class="down"><polyline points="0,47 12,42 25,47 39,41 52,46 66,40 80,46 91,41 100,45" stroke="#fff" stroke-width="26"/><polyline points="0,47 12,42 25,47 39,41 52,46 66,40 80,46 91,41 100,45" stroke="var(--pop)" stroke-width="13"/></g></svg>
-<div class="ask"><div class="wrap"><p class="how">Have a go! Is it <b>TRUE</b> or <b>FALSE</b>?</p><h2 id="q"></h2><div class="btns"><button class="plate" value="TRUE">TRUE</button><button class="plate white" value="FALSE">FALSE</button></div></div></div>
-<div class="ans" aria-live="polite"><div class="wrap"><div class="body"><p class="you" id="you"></p><p class="word" id="word"></p><p class="why" id="why"></p><p class="src">Source: <a id="src"></a></p><button class="plate" id="next"></button></div></div></div>
-<p class="pc"></p>
-</section>
-<div class="tremor" aria-hidden="true"></div>
-<section class="play"><div class="wrap"><ol>
-<li><h3>TV on.</h3><p>Put World Wide Wow on the big screen, or watch on your phone, tablet or laptop.</p></li>
-<li><h3>Phones out.</h3><p>Open the same show on your phone and find the live chat. The YouTube app on a TV doesn't show the chat, so your phone is your buzzer.</p></li>
-<li><h3>Everyone plays!</h3><p>Type your answer before the clock runs out. Get it right to earn points and climb the board, just for fun.</p></li>
+<section class="go" id="go" aria-label="Have a go"><div class="wrap">
+<div class="card" aria-live="polite"><div class="ask"><p class="how">Have a go! Is it TRUE or FALSE?</p><h2 class="q" id="q"></h2><div class="pick"><button class="btn" value="TRUE">TRUE</button><button class="btn" value="FALSE">FALSE</button></div></div>
+<div class="ans"><p class="r" id="r"></p><p class="w" id="w"></p><p class="src">Source: <a id="src"></a></p><button class="btn" id="next"></button></div></div>
+<div class="me"><img id="me" src="img/chick.webp" alt="Your chicken"></div>
+</div></section>
+<section class="play"><div class="wrap"><h2 class="ol">How to play</h2><ol>
+<li><img src="img/chickp.webp" alt="" loading="lazy"><h3>Type TRUE or FALSE</h3><p>Use the live chat on YouTube. Your first answer is the one that counts.</p></li>
+<li><img src="img/bowl.webp" alt="" loading="lazy" style="object-fit:contain"><h3>Get it right and eat</h3><p>Your chicken tucks into the corn and grows. Answer quickly to grow faster.</p></li>
+<li><img src="img/roastb.webp" alt="" loading="lazy"><h3>Get it wrong and roast</h3><p>You're dinner! Don't worry, you can start again as a chick in the next round.</p></li>
 </ol></div></section>
-<section class="rounds"><div class="wrap"><h2>Quick rounds. Big surprises.</h2><dl>
-<div><dt>True or false</dt><dd>Type TRUE or FALSE</dd></div>
-<div><dt>Guess the number</dt><dd>Type your best guess</dd></div>
-<div><dt>Higher or lower</dt><dd>Type HIGHER or LOWER</dd></div>
-<div><dt>Which came first?</dt><dd>Type A or B</dd></div>
-<div><dt>Odd one out</dt><dd>Type A, B, C or D</dd></div>
-<div><dt>Spot the fake</dt><dd>Three are true, one is made up. Type its letter</dd></div>
-<div><dt>Zoomed in</dt><dd>We show a tiny bit of a photo. Type what it is</dd></div>
-<div><dt>Crack the picture</dt><dd>Pieces fall away. Type what's hiding there</dd></div>
-<div><dt>Emoji puzzles</dt><dd>Say what you see, then type the answer</dd></div>
-<div><dt>Real 3D scans</dt><dd>A museum object slowly spins. Type what it is</dd></div>
-<div><dt>Love or leave</dt><dd>Type LOVE or LEAVE and see which side wins</dd></div>
-</dl></div></section>
-<section class="true"><div class="wrap"><h2>Sounds made up? It isn't!</h2><p>Every answer comes with a quick reason why and the name of the source, so you can amaze everyone at dinner.</p><a class="plate" href="https://www.youtube.com/@WW24Live/live">Play on YouTube</a></div></section>
+<section class="grow rays"><div class="wrap"><h2 class="ol">How big can you get?</h2><p>Keep getting them right to turn into something new. The biggest chicken of all wears the crown.</p><ul class="row">
+<li style="padding-inline:16%"><img src="img/chick.webp" alt="">Chick</li><li style="padding-inline:12%"><img src="img/hen.webp" alt="">Hen</li><li style="padding-inline:4%"><img src="img/rooster.webp" alt="">Rooster</li><li style="padding-inline:4%"><img src="img/pirate.webp" alt="">Pirate</li><li><img src="img/ninja.webp" alt="">Ninja</li><li style="padding-inline:5%"><img src="img/robot.webp" alt="">Robot</li><li><img src="img/hero.webp" alt="">Superhero</li><li style="margin-inline:-6%"><img src="img/dragon.webp" alt="">Dragon</li></ul></div></section>
 </main>
-<footer><div class="wrap">
-<a class="logo" href="./" aria-label="WW24 World Wide Wow, home"><span class="fam">WW24</span><span class="row" aria-hidden="true"><span class="small">WORLD<br>WIDE</span><span class="big"><span class="up">WOW</span><span class="dn">WOW</span></span></span></a>
-<nav aria-label="Footer"><a href="https://www.youtube.com/@WW24Live/live">Watch on YouTube</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="credits.html">Credits</a></nav>
-</div></footer>
-<script src="play.js"></script><script>show()</script>
+<footer><div class="wrap"><a class="logo" href="./" aria-label="Winner Winner Chicken Dinner, home"><b aria-hidden="true">WINNER WINNER</b><i aria-hidden="true">CHICKEN DINNER</i></a>
+<nav aria-label="Footer"><a href="https://www.youtube.com/@WW24Live/live">Watch on YouTube</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="credits.html">Credits</a></nav></div></footer>
+<script src="play.js"></script>
 </body></html>
