@@ -1,44 +1,42 @@
 <!doctype html>
-<html lang="en-GB">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Winner Winner Chicken Dinner: the live TRUE or FALSE game</title>
-<meta name="description" content="A live TRUE or FALSE game on YouTube. Type your answer in the chat. Get it right and your chicken eats. Get it wrong and you're dinner! Free to play.">
-<meta name="theme-color" content="#19a6ff">
-<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png">
-<link rel="canonical" href="https://ww24live.com/">
-<meta property="og:title" content="Winner Winner Chicken Dinner: the live TRUE or FALSE game">
-<meta property="og:description" content="Get it right and your chicken eats. Get it wrong and you're dinner! Free to play in the YouTube chat.">
-<meta property="og:image" content="https://ww24live.com/img/share.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="fonts/lilita.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="game.css">
-</head>
-<body>
-<a class="skip" href="#go">Skip to the game</a>
-<header class="open rays"><div class="yard"></div><div class="wrap">
-<div><h1 class="logo" aria-label="Winner Winner Chicken Dinner"><b aria-hidden="true">WINNER WINNER</b><i aria-hidden="true">CHICKEN DINNER</i></h1>
-<h2><span>Get it right and you eat.</span> <span>Get it wrong and you're dinner!</span></h2>
-<p>It's a live TRUE or FALSE game on YouTube. Type your answer in the chat and your own chicken joins in. It's free!</p>
-<a class="btn" href="https://www.youtube.com/@WW24Live/live">Play on YouTube</a></div>
-<div class="cast"><img class="king" src="img/king.webp" alt="A golden chick wearing a crown"><img class="a" src="img/chickb.webp" alt=""><img class="c" src="img/roast.webp" alt="A roast chicken on a plate"></div>
-</div></header>
-<main>
-<section class="go" id="go" aria-label="Have a go"><div class="wrap">
-<div class="card" aria-live="polite"><div class="ask"><p class="how">Have a go! Is it TRUE or FALSE?</p><h2 class="q" id="q"></h2><div class="pick"><button class="btn" value="TRUE">TRUE</button><button class="btn" value="FALSE">FALSE</button></div></div>
-<div class="ans"><p class="r" id="r"></p><p class="w" id="w"></p><p class="src">Source: <a id="src"></a></p><button class="btn" id="next"></button></div></div>
-<div class="me"><img id="me" src="img/chick.webp" alt="Your chicken"></div>
-</div></section>
-<section class="play"><div class="wrap"><h2 class="ol">How to play</h2><ol>
-<li><img src="img/chickp.webp" alt="" loading="lazy"><h3>Type TRUE or FALSE</h3><p>Use the live chat on YouTube. Your first answer is the one that counts.</p></li>
-<li><img src="img/bowl.webp" alt="" loading="lazy" style="object-fit:contain"><h3>Get it right and eat</h3><p>Your chicken tucks into the corn and grows. Answer quickly to grow faster.</p></li>
-<li><img src="img/roastb.webp" alt="" loading="lazy"><h3>Get it wrong and roast</h3><p>You're dinner! Don't worry, you can start again as a chick in the next round.</p></li>
-</ol></div></section>
-<section class="grow rays"><div class="wrap"><h2 class="ol">How big can you get?</h2><p>Keep getting them right to turn into something new. The biggest chicken of all wears the crown.</p><ul class="row">
-<li style="padding-inline:16%"><img src="img/chick.webp" alt="">Chick</li><li style="padding-inline:12%"><img src="img/hen.webp" alt="">Hen</li><li style="padding-inline:4%"><img src="img/rooster.webp" alt="">Rooster</li><li style="padding-inline:4%"><img src="img/pirate.webp" alt="">Pirate</li><li><img src="img/ninja.webp" alt="">Ninja</li><li style="padding-inline:5%"><img src="img/robot.webp" alt="">Robot</li><li><img src="img/hero.webp" alt="">Superhero</li><li style="margin-inline:-6%"><img src="img/dragon.webp" alt="">Dragon</li></ul></div></section>
-</main>
-<footer><div class="wrap"><a class="logo" href="./" aria-label="Winner Winner Chicken Dinner, home"><b aria-hidden="true">WINNER WINNER</b><i aria-hidden="true">CHICKEN DINNER</i></a>
-<nav aria-label="Footer"><a href="https://www.youtube.com/@WW24Live/live">Watch on YouTube</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="credits.html">Credits</a></nav></div></footer>
-<script src="play.js"></script>
-</body></html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WW24: things I'm building for everyone to use</title>
+<meta name="description" content="A chicken quiz, a Christmas show, two news screens and more. See what I have made so far, and play along for free."><meta name="theme-color" content="#14161f">
+<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png"><link rel="canonical" href="https://ww24live.com/">
+<meta property="og:title" content="WW24: things I'm building for everyone to use"><meta property="og:description" content="A chicken quiz, a Christmas show, two news screens and more. See what I have made so far, and play along for free."><meta property="og:image" content="https://ww24live.com/home/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Ar;src:url(home/archivo.woff2);font-weight:100 900;font-stretch:62% 125%}@font-face{font-family:L;src:url(home/logo.ttf)}
+*{box-sizing:border-box;margin:0;min-width:0}html{-webkit-text-size-adjust:100%}
+body{font:450 18px/1.5 Ar,Arial,sans-serif;background:var(--bg);color:var(--fg);overflow-x:clip}
+a{color:inherit;text-underline-offset:.2em}video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
+.logo{display:block;height:auto;overflow:visible}.logo text{font-family:L;font-size:330px}
+h1{font:720 clamp(29px,4.4vw,54px)/1.12 Ar;letter-spacing:-.015em;text-wrap:balance}
+h2{font:800 clamp(32px,5vw,64px)/1.02 Ar;font-stretch:112%;letter-spacing:-.02em;text-wrap:balance}
+.st{font-weight:700}.d{max-width:30em;margin-top:12px}
+.btn{display:inline-block;margin-top:20px;background:var(--ac);color:var(--on);font-weight:760;text-decoration:none;padding:14px 26px;border-radius:99px}
+footer{display:flex;flex-wrap:wrap;gap:8px 24px;padding:34px var(--g);font-size:17px}footer a{padding:8px 0}
+:root{--g:max(20px,calc((100vw - 1160px)/2))}:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+
+
+/* shared */
+.top{padding:30px var(--g) 44px;}.win{position:relative;margin-bottom:28px;overflow:hidden}.win video{position:absolute;inset:1px;width:calc(100% - 2px);height:calc(100% - 2px)}.win svg{position:relative;width:100%}
+h1{max-width:20em;font-weight:820}h2{font-weight:900;font-size:clamp(34px,5vw,68px);line-height:1}.d{margin:0;max-width:26em;font-size:21px;font-weight:560;line-height:1.4}.st{font-weight:800;font-size:17px;line-height:1}
+.btn{margin-top:18px;border-radius:0;font-size:20px;font-weight:820;padding:16px 28px}.v{overflow:hidden;aspect-ratio:16/9}.t .v{aspect-ratio:9/16}
+footer{font-weight:620}
+article{display:grid;gap:18px}.st{margin-bottom:10px}
+/* big clips, edge to edge on a phone, with the name on a bar under each. --bar and --on colour the bar */
+main{background:var(--bg)}article{gap:0;padding-bottom:44px}.v{order:-1}.hd{background:var(--bar);color:var(--on);padding:18px var(--g) 20px}.bd{padding:18px var(--g) 0}.btn{background:var(--bar);color:var(--on)}
+.top{background:var(--bg);color:var(--fg)}footer{background:var(--ink);color:var(--ft,#fff)}
+.logo .cut{fill:var(--bg)}
+@media(min-width:760px){article{display:flex;flex-direction:column;align-items:stretch;max-width:1160px;margin:0 auto;padding-bottom:72px}.hd,.bd{padding-inline:28px}.t .v{height:620px;aspect-ratio:auto;background:var(--ink)}.t .v video{object-fit:contain;background:none}.d{font-size:23px}.top{padding-block:40px 64px}h2{font-size:clamp(34px,3.8vw,54px)}}
+/* colours: dark page, each build has its own colour (--own) for its bar and words */
+body{--bg:#14161f;--fg:#fff;--bar:#ffe500;--on:#10121a;--ink:#23273a}article{--bar:var(--own)}.d{color:var(--own)}
+</style></head><body>
+<header class="top"><div class="win"><video src="home/logo.mp4" poster="home/logo.jpg" muted="" loop="" playsinline="" preload="auto" aria-hidden="true"></video><svg class="logo" role="img" aria-label="WW24" viewBox="0 0 901.0164352457525 236.03125"><defs><mask id="m"><rect x="-9" y="-9" width="919.0164352457525" height="254.03125" fill="#fff"></rect><g transform="translate(0 232.03125) scale(.8 1)"><text fill="#000">W</text></g><g transform="translate(245.51959130859376 232.03125) scale(.8 1)"><text fill="#000">W</text></g><g transform="translate(490.576183291532 232.03125) skewX(-11) scale(.86 1)"><text fill="#000">2</text></g><g transform="translate(666.6198566802038 232.03125) skewX(-11) scale(.86 1)"><text fill="#000">4</text></g></mask></defs><rect x="-9" y="-9" width="919.0164352457525" height="254.03125" class="cut" mask="url(#m)"></rect></svg></div><h1>I'm exploring, building things, and releasing them for everyone to use.</h1></header><main class="all"><article class="t" style="--own:#ffe500"><div class="hd"><p class="st">On now</p><h2>Winner Winner Chicken Dinner</h2></div><div class="v" id="v0"><video src="home/chick.mp4" poster="home/chick.jpg" muted="" loop="" playsinline="" preload="auto" aria-hidden="true"></video></div><div class="bd"><p class="d">A live TRUE or FALSE game on YouTube. Get it right and your chicken eats. Get it wrong and you're dinner!</p><!-- link to the live game: change it here only -->
+<a class="btn" href="https://www.youtube.com/@WW24Live/live">Play along</a></div></article><article class="w" style="--own:#ff7a7a"><div class="hd"><p class="st">Christmas special</p><h2>World Wide Wow</h2></div><div class="v" id="v1"><video src="home/wow.mp4" poster="home/wow.jpg" muted="" loop="" playsinline="" preload="auto" aria-hidden="true"></video></div><div class="bd"><p class="d">A big Christmas quiz I made so my family could all play along together. I even gave away a £5 shopping voucher, just for fun.</p></div></article><article class="w" style="--own:#ff9d2e"><div class="hd"><p class="st">News</p><h2>War Room</h2></div><div class="v" id="v2"><video src="home/war.mp4" poster="home/war.jpg" muted="" loop="" playsinline="" preload="none" aria-hidden="true"></video></div><div class="bd"><p class="d">What's going on around the world, on one glowing map.</p></div></article><article class="w" style="--own:#b9a5ff"><div class="hd"><p class="st">News</p><h2>Good News Live</h2></div><div class="v" id="v3"><video src="home/good.mp4" poster="home/good.jpg" muted="" loop="" playsinline="" preload="none" aria-hidden="true"></video></div><div class="bd"><p class="d">The same idea, but only the nice stuff.</p></div></article><article class="t" style="--own:#5ff0d8"><div class="hd"><p class="st">Game</p><h2>Squirmz</h2></div><div class="v" id="v4"><video src="home/squirmz.mp4" poster="home/squirmz.jpg" muted="" loop="" playsinline="" preload="none" aria-hidden="true"></video></div><div class="bd"><p class="d">Answer right and your snake grows. Answer wrong and it pops.</p></div></article></main><footer><a href="https://www.youtube.com/@WW24Live">YouTube</a><a href="mailto:hello@ww24live.com">Say hello</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="credits.html">Credits</a></footer>
+<script>
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const all=document.querySelectorAll('video');
+const seen=new IntersectionObserver(r=>r.forEach(({target:v,isIntersecting:n})=>{if(n){v.muted=true;v.play().catch(()=>{})}else v.pause()}),{threshold:.15});
+const near=new IntersectionObserver(r=>r.forEach(({target:v,isIntersecting:n})=>{if(n){v.preload='auto';near.unobserve(v)}}),{rootMargin:'120% 0%'});
+all.forEach(v=>{seen.observe(v);near.observe(v)})}
+</script></body></html>
